@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la" />
+  <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false" />
+
+  <!-- AU_TECHPACK_AUDIO_HANDSET.LA.10.0.R7.00.00.00.000.010 -->
+  <project remote="clo-la" name="platform/hardware/qcom/audio-ar" path="vendor/qcom/opensource/audio-hal/primary-hal" revision="34c7dd9fa7fc0cd5537aa0fa0c566379d0386dd3" upstream="refs/heads/audio-ahal-handset.lnx.10.0.r10-rel" groups="base">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_vendor_product.mk" src="configs/audio_vendor_product.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio-techpack.mk" src="configs/sun/audio-techpack.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/audio-hal/st-hal-ar" path="vendor/qcom/opensource/audio-hal/st-hal" revision="2a8caefd065ae2bfd1213d7ac3368c46f111222a" upstream="refs/heads/audio-ahal-handset.lnx.10.0.r10-rel" groups="hal" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/agm" path="vendor/qcom/opensource/agm" revision="d4983eaf3981cd605c76c929ca66c830ba4571e3" upstream="refs/heads/audio-core-handset.lnx.10.0.r8-rel" groups="hal" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/arpal-lx" path="vendor/qcom/opensource/pal" revision="dc5040c25efe86e69331a37e4752fe768dd529f9" upstream="refs/heads/audio-core-handset.lnx.10.0.r8-rel" groups="hal" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-devicetree" path="vendor/qcom/opensource/audio-devicetree" revision="2d5d9a6289edfad620b16c2c835be7eda8f9f511" upstream="refs/heads/audio-kernel-handset.lnx.10.0.r7-rel" groups="kernel" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-kernel-ar" path="vendor/qcom/opensource/audio-kernel" revision="b2ddcdea34567b5b09927e2f7ad9581ec788b3e7" upstream="refs/heads/audio-kernel-handset.lnx.10.0.r7-rel" groups="kernel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/audio_kernel_vendor_board.mk" src="audio_kernel_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_kernel_product_board.mk" src="audio_kernel_product_board.mk" />
+    </project>
+
+  <!-- AU_TECHPACK_BTFM.LA.1.0.R7.00.00.00.000.009 -->
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/bt-devicetree" path="vendor/qcom/opensource/bt-devicetree" revision="ecfda2c8b9bd89ea96cf7acf9b34871b86771bba" upstream="refs/heads/bt-kernel.lnx.15.0.r8-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/bt-kernel" path="vendor/qcom/opensource/bt-kernel" revision="1465570f74a2150b375e930d5425fcc7ceacfb0c" upstream="refs/heads/bt-kernel.lnx.15.0.r8-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/bt_kernel_vendor_board.mk" src="bt_kernel_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/bt_kernel_product_board.mk" src="bt_kernel_product_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/bt-external" path="vendor/qcom/opensource/bt-external" revision="08d4f4abfdf9415916c6a8b6257d789bd979505b" upstream="refs/heads/bt-vndr.lnx.15.0.r10-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/btfm_techpack.mk" src="btfm_techpack.mk" />
+    </project>
+
+  <!-- AU_TECHPACK_CAMERA.IOT.5.0.R2.00.00.00.000.009 -->
+  <project remote="clo-la" name="meta-qti-camera" path="poky/meta-qti-camera" revision="260b00d14b9e6dc93b18814866a565650adbed35" upstream="refs/heads/camera-meta-iot.le.8.0.r2-rel" />
+  <project remote="clo-la" name="platform/external/glide_4.16" path="external/glide_4.16" revision="744af94c8cd90a062eb9b63d4f2b85c1b935f602" upstream="refs/heads/camera-snapdragoncamera-iot.lnx.8.0.r2-rel" />
+  <project remote="clo-la" name="platform/packages/apps/SnapdragonCamera" path="vendor/codeaurora/packages/apps/SnapdragonCamera" revision="ac7e5fa031247aeaa0ac3d682929aa5ecc31d5f2" upstream="refs/heads/camera-snapdragoncamera-iot.lnx.8.0.r2-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/app_snapcam_product.mk" src="app_snapcam_system_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/camera-devicetree" path="vendor/qcom/opensource/camera-devicetree" revision="cab0c8acc9a6411757d3adcb5a882c7c1029fc84" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r6-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/camera-kernel" path="vendor/qcom/opensource/camera-kernel" revision="9fe041c31accc38fc30203f3b3f69dbe62066953" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r6-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/camera-kernel_board.mk" src="board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/camera-kernel_product.mk" src="product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/camera-extension" path="vendor/qcom/opensource/camera-extension" revision="a2a3fed105f2f9f1d86a8ed9c4aad761cc314f1c" upstream="refs/heads/camera-snapdragoncamera-iot.lnx.8.0.r2-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/app_cam_extension_product.mk" src="app/src/main/app_cam_extension_product.mk" />
+    </project>
+
+  <!-- AU_TECHPACK_CV.LA.2.1.R6.00.00.00.000.006 -->
+  <project remote="clo-la" name="platform/vendor/opensource/eva-devicetree" path="vendor/qcom/opensource/eva-devicetree" revision="0e2ff05ecbc65a5f386e145bf2e4dd8b8b4f4305" upstream="refs/heads/eva-kernel.lnx.3.1.r6-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/eva-kernel" path="vendor/qcom/opensource/eva-kernel" revision="c2e71c200263985ce0d682f9f9f43a75b9552ccf" upstream="refs/heads/eva-kernel.lnx.3.1.r6-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/eva_kernel_product.mk" src="eva_kernel_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/eva_kernel_board.mk" src="eva_kernel_board.mk" />
+    </project>
+
+  <!-- AU_TECHPACK_DISPLAY.LA.5.10.R2.00.00.00.000.011 -->
+  <project remote="clo-la" name="display/libgbm" path="vendor/qcom/opensource/display/libgbm" revision="0c603a2dff6deda832216d8ac88cf0cff00af317" upstream="refs/heads/display-le.lnx.5.10.r9-rel" />
+  <project remote="clo-la" name="meta-qti-display" path="meta-qti-display" revision="b703646f307ef64f46fd7ebe40172e15885378b2" upstream="refs/heads/display-le.lnx.5.10.r9-rel" />
+  <project remote="clo-la" name="platform/hardware/qcom/display" path="hardware/qcom/display" revision="7650555f44d2ae4845524d3388bab0004a452b09" upstream="refs/heads/display.lnx.11.10.r9-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-techpack.mk" src="config/display-techpack.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-product.mk" src="config/display-product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/display-board.mk" src="config/display-board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/display-core" path="vendor/qcom/opensource/display-core" revision="19d965acde79df3f786727610ea6c7aefad85a63" upstream="refs/heads/display.lnx.11.10.r9-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-core-product.mk" src="config/display-core-product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/display-devicetree" path="vendor/qcom/opensource/display-devicetree" revision="f60da11202d21e4de30bea85c45dc80496331850" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/display-drivers" path="vendor/qcom/opensource/display-drivers" revision="1c8191d604cbf772d4e9a579549f12b679815ae6" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/display_driver_product.mk" src="display_driver_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/display_driver_board.mk" src="display_driver_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/display-intf" path="vendor/qcom/opensource/display-intf" revision="72c7329bf90687317996d84ad948523a0886c73b" upstream="refs/heads/display-intf.lnx.1.0.r56-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/mm-devicetree" path="vendor/qcom/opensource/mm-devicetree" revision="b4eddad70323ae279269ade618b7d478506cd748" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/mm-drivers" path="vendor/qcom/opensource/mm-drivers" revision="cc0c1e7535794f4fe77523e72458c7fcb1eacfec" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/mm_driver_product.mk" src="mm_driver_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/mm_driver_board.mk" src="mm_driver_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/display/sdm-composer" path="vendor/qcom/opensource/display/sdm-composer" revision="34047706d23941fb085f283a8bfa1f6f7985b317" upstream="refs/heads/display-le.lnx.5.10.r9-rel" />
+
+  <!-- AU_TECHPACK_GRAPHICS.LA.15.0.R7.00.00.00.000.006 -->
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-devicetree" path="vendor/qcom/opensource/graphics-devicetree" revision="bc7556ef8c057a8cc99924d01a6cebea105cdeee" upstream="refs/heads/gfx-devicetree-oss.lnx.15.0.r10-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-kernel" path="vendor/qcom/opensource/graphics-kernel" revision="3b1ddaec5938859fd2d3ea9bb0bf4d7860509476" upstream="refs/heads/gfx-kernel.lnx.15.0.r12-rel" />
+
+  <!-- AU_TECHPACK_SENSORS.LA.5.0.R7.00.00.00.000.006 -->
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/sensing-hub" path="vendor/qcom/opensource/sensing-hub" revision="5908819d402ddfb8c4a6e2931dd4199510701472" upstream="refs/heads/sensors-vndr.lnx.8.0.r8-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/sensinghub_vendor_product.mk" src="build_config/sensinghub_vendor_product.mk" />
+    </project>
+
+  <!-- AU_TECHPACK_VIDEO.LA.5.0.R7.00.00.00.000.007 -->
+  <project remote="clo-la" name="platform/vendor/opensource/mmrm-devicetree" path="vendor/qcom/opensource/mmrm-devicetree" revision="92a3edcb0e3859e53e8b47a8f5692931ea2ea481" upstream="refs/heads/mmrm-kernel.lnx.5.0.r7-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/mmrm-driver" path="vendor/qcom/opensource/mmrm-driver" revision="1dfe86203e08eee32cb5e9bb4ae8c4bf3f745401" upstream="refs/heads/mmrm-kernel.lnx.5.0.r7-rel" groups="cyborg">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/mmrm_kernel_board.mk" src="mmrm_kernel_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/mmrm_kernel_product.mk" src="mmrm_kernel_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/mmrm-driver-test" path="vendor/qcom/opensource/mmrm-driver-test" revision="6bf6bea3294b39527144a463d4d2f9d45c3fa89f" upstream="refs/heads/mmrm-kernel.lnx.5.0.r7-rel" groups="cyborg" />
+  <project remote="clo-la" name="platform/vendor/opensource/video-devicetree" path="vendor/qcom/opensource/video-devicetree" revision="e2aa8affda3894fb8a6a415615aacc1e17f0ec37" upstream="refs/heads/video-kernel.lnx.5.0.r7-rel" />
+  <project remote="clo-la" name="platform/vendor/opensource/video-driver" path="vendor/qcom/opensource/video-driver" revision="809e1792421d1e6a038531d4c579022479338054" upstream="refs/heads/video-kernel.lnx.5.0.r7-rel" groups="cyborg">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/video_kernel_product.mk" src="video_kernel_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/video_kernel_board.mk" src="video_kernel_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/video-driver-test" path="vendor/qcom/opensource/video-driver/test" revision="66256693d2930b5846686fa1894fd42e8b7b8d5a" upstream="refs/heads/video-kernel.lnx.5.0.r7-rel" groups="cyborg" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wfd-commonsys" path="vendor/qcom/opensource/wfd" revision="309a4fca95f02ee3e297e65ea9cedd581982afa3" upstream="refs/heads/wfd-userspace.lnx.8.5.0.r8-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/video-qapi" path="vendor/qcom/opensource/video-qapi" revision="76d9ff9f6c3a10cd8807a76f3f664f88e0b850a4" upstream="refs/heads/video-userspace.lnx.codec2.5.0.r9-rel" />
+
+  <!-- AU_TECHPACK_WLAN.LA.1.0.R6.00.00.00.000.009 -->
+  <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="22927fd9a2785cf741544a8353a7d2ae9f4dc618" upstream="refs/heads/wlan-aosp.lnx.15.0.r27-rel" />
+  <project remote="clo-la" name="platform/system/qcom" path="vendor/qcom/opensource/softap" revision="af6c12786bd66fb2d4f205d223085b7179020692" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r149-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/fw-api" path="vendor/qcom/opensource/wlan/fw-api" revision="c631ec63e54a64dd11028ba43be66d68b82be39e" upstream="refs/heads/wlan-api.lnx.1.0.r354-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/platform" path="vendor/qcom/opensource/wlan/platform" revision="0f32570d0780669f914bbe9ada0f741711f8e5c1" upstream="refs/heads/wlan-platform.lnx.2.0.r41-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn" path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" revision="f7c5a9339e6dfb0df717de6a108ca85cc6ebd72d" upstream="refs/heads/wlan-cmn.driver.lnx.2.8.r7-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qcacld-3.0" path="vendor/qcom/opensource/wlan/qcacld-3.0" revision="9211133dbd704fb76d88b98392dced5db720fee9" upstream="refs/heads/wlan-cld3.driver.lnx.2.8.r7-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="vendor/qcom/opensource/wlan/utils/sigma-dut" revision="e14ba68e8d1df3253e5bad31d5d4eeeb1a2381ec" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r149-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/wlan-devicetree" path="vendor/qcom/opensource/wlan/wlan-devicetree" revision="c08d1c80663064f49385a582c0530f76ef9ead0b" upstream="refs/heads/wlan-platform.lnx.2.0.r41-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom/wlan" path="device/qcom/wlan" revision="b76a2b8dee6a733d81b953115e3cd60d621dfcf0" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r149-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/wlan_techpack.mk" src="wlan_techpack.mk" />
+    </project>
+
+  <!-- KERNEL.PLATFORM.4.0.r13-00800-kernel.0 -->
+  <project remote="clo-la" name="abl/tianocore/edk2" path="kernel_platform/bootable/bootloader/edk2" revision="a8b67dcbc341dce497785e3c5e84fd769df93aac" upstream="refs/heads/uefi.lnx.5.0.r53-rel" />
+  <project remote="clo-la" name="kernel/build" path="kernel_platform/build/kernel" revision="1468c355888da2800a23493ca2b6a31535a7d2cc" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
+        <linkfile dest="kernel_platform/tools/bazel" src="kleaf/bazel.sh" />
+        <linkfile dest="kernel_platform/build/build_utils.sh" src="build_utils.sh" />
+        <linkfile dest="kernel_platform/build/all-variants.sh" src="all-variants.sh" />
+        <linkfile dest="kernel_platform/build/brunch" src="brunch" />
+        <linkfile dest="kernel_platform/build/build_abl.sh" src="build_abl.sh" />
+        <linkfile dest="kernel_platform/build/build_module.sh" src="build_module.sh" />
+        <linkfile dest="kernel_platform/build/android/export_headers.py" src="android/export_headers.py" />
+        <linkfile dest="kernel_platform/build/android/merge_dtbs.py" src="android/merge_dtbs.py" />
+        <linkfile dest="kernel_platform/build/android/merge_dtbs.sh" src="android/merge_dtbs.sh" />
+        <linkfile dest="kernel_platform/build/android/prepare_vendor.sh" src="android/prepare_vendor.sh" />
+        <linkfile dest="kernel_platform/build/BUILD.bazel" src="BUILD.bazel" />
+        <linkfile dest="kernel_platform/build/build-tools/path" src="build-tools/path" />
+        <linkfile dest="kernel_platform/build/_setup_env.sh" src="_setup_env.sh" />
+        <linkfile dest="kernel_platform/build/multi-switcher.sh" src="multi-switcher.sh" />
+        <linkfile dest="kernel_platform/build/kleaf" src="kleaf" />
+        <linkfile dest="kernel_platform/build/abi" src="abi" />
+        <linkfile dest="kernel_platform/build/static_analysis" src="static_analysis" />
+        <linkfile dest="kernel_platform/build/_wrapper_common.sh" src="_wrapper_common.sh" />
+        <linkfile dest="kernel_platform/WORKSPACE" src="kleaf/bazel.WORKSPACE" />
+        <linkfile dest="kernel_platform/MODULE.bazel" src="kleaf/bzlmod/bazel.MODULE.bazel" />
+        <linkfile dest="kernel_platform/WORKSPACE.bzlmod" src="kleaf/bzlmod/bazel.WORKSPACE.bzlmod" />
+    </project>
+  <project remote="clo-la" name="kernel/common" path="kernel_platform/common" revision="ca8ae4fee12d40841934ad89ac27389aa670fa38" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel">
+        <linkfile dest="kernel_platform/.source_date_epoch_dir" src="." />
+    </project>
+  <project remote="clo-la" name="kernel/common-modules/trusty" path="kernel_platform/common-modules/trusty" revision="d2c32e699ecc0043b54358d7d25dd3cf3d41d434" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel/common-modules/wonder" path="kernel_platform/common-modules/wonder" revision="c4bfcd76fc6ec7eeb89053fb40033c792fc85d6e" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel/prebuilts/build-tools" path="kernel_platform/prebuilts/kernel-build-tools" revision="b46264b70e3cdf70d08c9ae2df6ea3002b242ebc" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel/qcom" path="kernel_platform/msm-kernel" revision="ddc0554e2044abf7318c2546f0ab8f7f40105f36" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
+        <linkfile dest="kernel_platform/build_with_bazel.py" src="build_with_bazel.py" />
+        <linkfile dest="kernel_platform/build/qcom_build_extensions" src="qcom_build_extensions" />
+    </project>
+  <project remote="clo-la" name="kernel_platform/build/bazel_common_rules" path="kernel_platform/build/bazel_common_rules" revision="3e577f2802048384e9575dd4d0d8864a7a2aa160" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/external/bazel-contrib-rules_devicetree" path="kernel_platform/external/bazel-contrib-rules_devicetree" revision="1664374016a47b392b1a16df5d460479975c3998" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/external/bazel-skylib" path="kernel_platform/external/bazel-skylib" revision="6b103c40d8113f001475d5e13672922ef2aa0e5a" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-apple_support" path="kernel_platform/external/bazelbuild-apple_support" revision="f6003e1e3763f8aad9fb9acae79cfa5fff9ae988" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-bazel-central-registry" path="kernel_platform/external/bazelbuild-bazel-central-registry" revision="7018452ffac4fc070b29d5c5c872bac3c746a06a" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-platforms" path="kernel_platform/external/bazelbuild-platforms" revision="04d937168075c80205c96f31752000e9de759adb" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_cc" path="kernel_platform/external/bazelbuild-rules_cc" revision="5d626dcf48e0e97933b48456a86966971799c9e9" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_java" path="kernel_platform/external/bazelbuild-rules_java" revision="8e548c7053dffd1717d565f0409a88992f401da1" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_license" path="kernel_platform/external/bazelbuild-rules_license" revision="f578df4fd057ffe2023728444759535685631548" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_pkg" path="kernel_platform/external/bazelbuild-rules_pkg" revision="059aaa0ece0c03b731076db6300f50f83d25829a" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_python" path="kernel_platform/external/bazelbuild-rules_python" revision="f71847ac898655b67634bb14e77a7408c4fb5e00" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/dtc" path="kernel_platform/external/dtc" revision="abee18fa51c1ffdd58d5b481fb82735dfa6b8a2d" upstream="refs/heads/kernel.build.lnx.2.0.r52-rel" />
+  <project remote="clo-la" name="kernel_platform/external/libcap" path="kernel_platform/external/libcap" revision="8729338c078737da57a8b63ee88016799dfb4cdb" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/external/libcap-ng" path="kernel_platform/external/libcap-ng" revision="2bcc92ae19481dd2b8d3ce3abdfbbee49261abe6" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/external/lz4" path="kernel_platform/external/lz4" revision="124599333514066524f55f5f41fbf0d46212e598" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/external/pigz" path="kernel_platform/external/pigz" revision="9bc9fa17d499ddde88b77820f6d063e16c0cdd42" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/external/python/absl-py" path="kernel_platform/external/python/absl-py" revision="9ae5a78fc57c3cd539398373ae39601a8b923e62" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk-external" />
+  <project remote="clo-la" name="kernel_platform/external/toybox" path="kernel_platform/external/toybox" revision="91f90361fc563025e6d152d68d2072109500d602" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/external/virtio-media" path="kernel_platform/external/virtio-media" revision="e11fd6b3793964281c127ca26e0aa91edaab9f1f" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/external/zlib" path="kernel_platform/external/zlib" revision="b34cd2e4371556e913ad9801a924a891c74d1463" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/external/zopfli" path="kernel_platform/external/zopfli" revision="36c79f00e5229800d2aaa13fc42c301ec8ef1153" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/prebuilts/build-tools" path="kernel_platform/prebuilts/build-tools" revision="925470601d505da0e71c63c1d1008240a7d9c662" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernel_platform/prebuilts/clang-tools" path="kernel_platform/prebuilts/clang-tools" revision="1634c6a556d1f2c24897bf74156c6449486e8941" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/prebuilts/jdk/jdk11" path="kernel_platform/prebuilts/jdk/jdk11" revision="c6c90521b7c317f13d41bbd9336a8d45ee202cec" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/prebuilts/rust" path="kernel_platform/prebuilts/rust" revision="442511af884f074018466f85b4daadd4b0ac0050" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/system/tools/mkbootimg" path="kernel_platform/tools/mkbootimg" revision="f5c284e8998dd8a085cf027bb518b6c2b84cf744" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
+  <project remote="clo-la" name="kernel_platform/toolchain/prebuilts/ndk/r26" path="kernel_platform/prebuilts/ndk-r26" revision="abad5cbde7eb9684e37d7569810743a8a34826af" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernelplatform/prebuilts-master/clang/host/linux-x86" path="kernel_platform/prebuilts/clang/host/linux-x86" revision="3ea68b3bfa638b5a222e95b15dc31c9012a0eb8e" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="kernelplatform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" path="kernel_platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" revision="739d8a41b6096d384338a62995a04739aff8693d" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/devicetree" path="kernel_platform/qcom/opensource/devicetree" revision="62d3c6308a083190ce9a52d35efd8604d75f14de" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
+        <linkfile dest="kernel_platform/msm-kernel/arch/arm64/boot/dts/vendor" src="." />
+    </project>
+
+  <!-- LA.VENDOR.15.4.7.r2-02100-pakala.QISI16.0 (kernel drivers) -->
+  <project remote="clo-la" name="platform/vendor/nxp/opensource/driver" path="vendor/nxp/opensource/driver" revision="f12c9b74948ddfa58ee9f544c0644c087732395e" upstream="refs/heads/nfc-driver.lnx.15.0.r11-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-kernel-dlkm-vendor-product.mk" src="nfc_kernel_dlkm_vendor_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/nfc-kernel-dlkm-vendor-board.mk" src="nfc_kernel_dlkm_vendor_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/data-eth" path="vendor/qcom/opensource/data-eth" revision="9e7a8d2dc0d9cfee3aef172d5b1f1a54f58a81e8" upstream="refs/heads/data-kernel.lnx.4.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/dataeth_dlkm_vendor_board.mk" src="dataeth_dlkm_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataeth_dlkm_vendor_product.mk" src="dataeth_dlkm_vendor_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/dataipa" path="vendor/qcom/opensource/dataipa" revision="d9c7a2ab8a4616d6b7929d75e08f9bbd59d34d65" upstream="refs/heads/data-kernel.lnx.4.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/dataipa_dlkm_vendor_board.mk" src="dataipa_dlkm_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataipa_dlkm_vendor_product.mk" src="dataipa_dlkm_vendor_product.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataipa_binary_vendor_product.mk" src="dataipa_binary_vendor_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/mm-sys-kernel" path="vendor/qcom/opensource/mm-sys-kernel" revision="9ee78c53aecfe72913f5644c138e92504e181e3d" upstream="refs/heads/ubwcp-kernel.lnx.1.0.r23-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/ubwcp_kernel_vendor_board.mk" src="ubwcp_kernel_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/ubwcp_kernel_product_board.mk" src="ubwcp_kernel_product_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/synx-kernel" path="vendor/qcom/opensource/synx-kernel" revision="5fccfb12aecad9c9d89b5816ba4ea1de215595aa" upstream="refs/heads/synx-kernel.lnx.2.1.r13-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/synx_kernel_product.mk" src="synx_kernel_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/synx_kernel_board.mk" src="synx_kernel_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/opensource/touch-drivers" path="vendor/qcom/opensource/touch-drivers" revision="501ea7ab76ea98b994585ecacc79bbd967e0caec" upstream="refs/heads/touch-kernel.lnx.11.0.r57-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/touch_driver_board.mk" src="touch_driver_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/touch_driver_product.mk" src="touch_driver_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/data-kernel" path="vendor/qcom/opensource/data-kernel" revision="ca98472a56849c809986213ff6b069134ffc5945" upstream="refs/heads/data.lnx.15.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/data_dlkm_vendor_board.mk" src="data_dlkm_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/data_dlkm_vendor_product.mk" src="data_dlkm_vendor_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/synx-devicetree" path="vendor/qcom/opensource/synx-devicetree" revision="c4ac15f20c6ca552cc20ef0ee6229f60ed4caee1" upstream="refs/heads/synx-devicetree.lnx.2.0.r15-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/datarmnet" path="vendor/qcom/opensource/datarmnet" revision="9408cc5922734fc4b2e8d5e0af135c8d4531f561" upstream="refs/heads/data-kernel.lnx.4.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/datarmnet_dlkm_vendor_board.mk" src="datarmnet_dlkm_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/datarmnet_dlkm_vendor_product.mk" src="datarmnet_dlkm_vendor_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/datarmnet-ext" path="vendor/qcom/opensource/datarmnet-ext" revision="9c2d5a8f01b4f5a711133e3183c9c42947122ccb" upstream="refs/heads/data-kernel.lnx.4.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/datarmnet_ext_dlkm_vendor_board.mk" src="datarmnet_ext_dlkm_vendor_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/datarmnet_ext_dlkm_vendor_product.mk" src="datarmnet_ext_dlkm_vendor_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/dsp-devicetree" path="vendor/qcom/opensource/dsp-devicetree" revision="29cdbd873acb844731b62cc5a98acac8312edff7" upstream="refs/heads/dsp-kernel.lnx.2.0.r22-rel" />
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/dsp-kernel" path="vendor/qcom/opensource/dsp-kernel" revision="e16d40c74df22b7f622ac47e4e78a849579eb7f5" upstream="refs/heads/dsp-kernel.lnx.2.0.r22-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/dsp_kernel_board.mk" src="dsp_kernel_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dsp_kernel_product.mk" src="dsp_kernel_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/securemsm-kernel" path="vendor/qcom/opensource/securemsm-kernel" revision="1ad4c987cd00436b4d8ba400acc253185228ecb5" upstream="refs/heads/sec-kernel.lnx.14.15.r32-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/securemsm_kernel_product_board.mk" src="securemsm_kernel_product_board.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/securemsm_kernel_vendor_board.mk" src="securemsm_kernel_vendor_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/qcom/opensource/spu-kernel" path="vendor/qcom/opensource/spu-kernel" revision="4445e32fe54e40e9adee1142e2b1dd2efcc18c37" upstream="refs/heads/spu-kernel.lnx.2.0.r10-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/spu_driver_board.mk" src="spu_driver_board.mk" />
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/spu_driver_product.mk" src="spu_driver_product.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/st/opensource/driver" path="vendor/st/opensource/driver" revision="ab4fa6d8acbafdcfb33e295c3e955fbb47663ac2" upstream="refs/heads/nfc-st-driver.lnx.15.0.r11-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-kernel-dlkm-vendor-product-stm.mk" src="nfc_kernel_dlkm_vendor_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/nfc-kernel-dlkm-vendor-board-stm.mk" src="nfc_kernel_dlkm_vendor_board.mk" />
+    </project>
+  <project remote="clo-la" name="platform/vendor/st/opensource/eSE-driver" path="vendor/st/opensource/eSE-driver" revision="bf75abd0d49bfb96badd333b51c914492236e25a" upstream="refs/heads/ese-st-vendor.lnx.15.0.r7-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/ese_kernel_product.mk" src="ese_kernel_product.mk" />
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/ese_kernel_board.mk" src="ese_kernel_board.mk" />
+    </project>
+
+</manifest>
