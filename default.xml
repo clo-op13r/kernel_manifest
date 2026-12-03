@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la" />
+  <remote fetch="https://github.com" name="github" />
   <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false" />
 
   <!-- AU_TECHPACK_AUDIO_HANDSET.LA.10.0.R7.00.00.00.000.010 -->
@@ -12,7 +13,7 @@
   <project remote="clo-la" name="platform/vendor/qcom/opensource/agm" path="vendor/qcom/opensource/agm" revision="d4983eaf3981cd605c76c929ca66c830ba4571e3" upstream="refs/heads/audio-core-handset.lnx.10.0.r8-rel" groups="hal" />
   <project remote="clo-la" name="platform/vendor/qcom/opensource/arpal-lx" path="vendor/qcom/opensource/pal" revision="dc5040c25efe86e69331a37e4752fe768dd529f9" upstream="refs/heads/audio-core-handset.lnx.10.0.r8-rel" groups="hal" />
   <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-devicetree" path="vendor/qcom/opensource/audio-devicetree" revision="2d5d9a6289edfad620b16c2c835be7eda8f9f511" upstream="refs/heads/audio-kernel-handset.lnx.10.0.r7-rel" groups="kernel" />
-  <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-kernel-ar" path="vendor/qcom/opensource/audio-kernel" revision="b2ddcdea34567b5b09927e2f7ad9581ec788b3e7" upstream="refs/heads/audio-kernel-handset.lnx.10.0.r7-rel" groups="kernel">
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_audio-kernel" path="vendor/qcom/opensource/audio-kernel" revision="celerity" groups="kernel">
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/audio_kernel_vendor_board.mk" src="audio_kernel_vendor_board.mk" />
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_kernel_product_board.mk" src="audio_kernel_product_board.mk" />
     </project>
@@ -34,7 +35,7 @@
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/app_snapcam_product.mk" src="app_snapcam_system_product.mk" />
     </project>
   <project remote="clo-la" name="platform/vendor/opensource/camera-devicetree" path="vendor/qcom/opensource/camera-devicetree" revision="cab0c8acc9a6411757d3adcb5a882c7c1029fc84" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r6-rel" />
-  <project remote="clo-la" name="platform/vendor/opensource/camera-kernel" path="vendor/qcom/opensource/camera-kernel" revision="9fe041c31accc38fc30203f3b3f69dbe62066953" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r6-rel">
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_camera-kernel" path="vendor/qcom/opensource/camera-kernel" revision="celerity">
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/camera-kernel_board.mk" src="board.mk" />
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/camera-kernel_product.mk" src="product.mk" />
     </project>
@@ -61,13 +62,13 @@
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-core-product.mk" src="config/display-core-product.mk" />
     </project>
   <project remote="clo-la" name="platform/vendor/opensource/display-devicetree" path="vendor/qcom/opensource/display-devicetree" revision="f60da11202d21e4de30bea85c45dc80496331850" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel" />
-  <project remote="clo-la" name="platform/vendor/opensource/display-drivers" path="vendor/qcom/opensource/display-drivers" revision="1c8191d604cbf772d4e9a579549f12b679815ae6" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel">
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_display-drivers" path="vendor/qcom/opensource/display-drivers" revision="celerity">
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/display_driver_product.mk" src="display_driver_product.mk" />
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/display_driver_board.mk" src="display_driver_board.mk" />
     </project>
   <project remote="clo-la" name="platform/vendor/opensource/display-intf" path="vendor/qcom/opensource/display-intf" revision="72c7329bf90687317996d84ad948523a0886c73b" upstream="refs/heads/display-intf.lnx.1.0.r56-rel" />
   <project remote="clo-la" name="platform/vendor/opensource/mm-devicetree" path="vendor/qcom/opensource/mm-devicetree" revision="b4eddad70323ae279269ade618b7d478506cd748" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel" />
-  <project remote="clo-la" name="platform/vendor/opensource/mm-drivers" path="vendor/qcom/opensource/mm-drivers" revision="cc0c1e7535794f4fe77523e72458c7fcb1eacfec" upstream="refs/heads/display-kernel.lnx.11.10.r8-rel">
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_mm-drivers" path="vendor/qcom/opensource/mm-drivers" revision="celerity">
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/mm_driver_product.mk" src="mm_driver_product.mk" />
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/mm_driver_board.mk" src="mm_driver_board.mk" />
     </project>
@@ -75,7 +76,7 @@
 
   <!-- AU_TECHPACK_GRAPHICS.LA.15.0.R7.00.00.00.000.006 -->
   <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-devicetree" path="vendor/qcom/opensource/graphics-devicetree" revision="bc7556ef8c057a8cc99924d01a6cebea105cdeee" upstream="refs/heads/gfx-devicetree-oss.lnx.15.0.r10-rel" />
-  <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-kernel" path="vendor/qcom/opensource/graphics-kernel" revision="3b1ddaec5938859fd2d3ea9bb0bf4d7860509476" upstream="refs/heads/gfx-kernel.lnx.15.0.r12-rel" />
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_graphics-kernel" path="vendor/qcom/opensource/graphics-kernel" revision="celerity" />
 
   <!-- AU_TECHPACK_SENSORS.LA.5.0.R7.00.00.00.000.006 -->
   <project remote="clo-la" name="platform/vendor/qcom-opensource/sensing-hub" path="vendor/qcom/opensource/sensing-hub" revision="5908819d402ddfb8c4a6e2931dd4199510701472" upstream="refs/heads/sensors-vndr.lnx.8.0.r8-rel">
@@ -90,7 +91,7 @@
     </project>
   <project remote="clo-la" name="platform/vendor/opensource/mmrm-driver-test" path="vendor/qcom/opensource/mmrm-driver-test" revision="6bf6bea3294b39527144a463d4d2f9d45c3fa89f" upstream="refs/heads/mmrm-kernel.lnx.5.0.r7-rel" groups="cyborg" />
   <project remote="clo-la" name="platform/vendor/opensource/video-devicetree" path="vendor/qcom/opensource/video-devicetree" revision="e2aa8affda3894fb8a6a415615aacc1e17f0ec37" upstream="refs/heads/video-kernel.lnx.5.0.r7-rel" />
-  <project remote="clo-la" name="platform/vendor/opensource/video-driver" path="vendor/qcom/opensource/video-driver" revision="809e1792421d1e6a038531d4c579022479338054" upstream="refs/heads/video-kernel.lnx.5.0.r7-rel" groups="cyborg">
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_video-driver" path="vendor/qcom/opensource/video-driver" revision="celerity" groups="cyborg">
         <linkfile dest="vendor/qcom/defs/product-defs/vendor/video_kernel_product.mk" src="video_kernel_product.mk" />
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/video_kernel_board.mk" src="video_kernel_board.mk" />
     </project>
@@ -102,7 +103,7 @@
   <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="22927fd9a2785cf741544a8353a7d2ae9f4dc618" upstream="refs/heads/wlan-aosp.lnx.15.0.r27-rel" />
   <project remote="clo-la" name="platform/system/qcom" path="vendor/qcom/opensource/softap" revision="af6c12786bd66fb2d4f205d223085b7179020692" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r149-rel" />
   <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/fw-api" path="vendor/qcom/opensource/wlan/fw-api" revision="c631ec63e54a64dd11028ba43be66d68b82be39e" upstream="refs/heads/wlan-api.lnx.1.0.r354-rel" />
-  <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/platform" path="vendor/qcom/opensource/wlan/platform" revision="0f32570d0780669f914bbe9ada0f741711f8e5c1" upstream="refs/heads/wlan-platform.lnx.2.0.r41-rel" />
+  <project remote="github" name="clo-op13r/vendor_qcom_opensource_wlan_platform" path="vendor/qcom/opensource/wlan/platform" revision="celerity" />
   <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn" path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" revision="f7c5a9339e6dfb0df717de6a108ca85cc6ebd72d" upstream="refs/heads/wlan-cmn.driver.lnx.2.8.r7-rel" />
   <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qcacld-3.0" path="vendor/qcom/opensource/wlan/qcacld-3.0" revision="9211133dbd704fb76d88b98392dced5db720fee9" upstream="refs/heads/wlan-cld3.driver.lnx.2.8.r7-rel" />
   <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="vendor/qcom/opensource/wlan/utils/sigma-dut" revision="e14ba68e8d1df3253e5bad31d5d4eeeb1a2381ec" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r149-rel" />
@@ -113,7 +114,7 @@
 
   <!-- KERNEL.PLATFORM.4.0.r13-00800-kernel.0 -->
   <project remote="clo-la" name="abl/tianocore/edk2" path="kernel_platform/bootable/bootloader/edk2" revision="a8b67dcbc341dce497785e3c5e84fd769df93aac" upstream="refs/heads/uefi.lnx.5.0.r53-rel" />
-  <project remote="clo-la" name="kernel/build" path="kernel_platform/build/kernel" revision="1468c355888da2800a23493ca2b6a31535a7d2cc" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
+  <project remote="github" name="clo-op13r/android_kernel_build" path="kernel_platform/build/kernel" revision="celerity">
         <linkfile dest="kernel_platform/tools/bazel" src="kleaf/bazel.sh" />
         <linkfile dest="kernel_platform/build/build_utils.sh" src="build_utils.sh" />
         <linkfile dest="kernel_platform/build/all-variants.sh" src="all-variants.sh" />
@@ -142,7 +143,7 @@
   <project remote="clo-la" name="kernel/common-modules/trusty" path="kernel_platform/common-modules/trusty" revision="d2c32e699ecc0043b54358d7d25dd3cf3d41d434" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
   <project remote="clo-la" name="kernel/common-modules/wonder" path="kernel_platform/common-modules/wonder" revision="c4bfcd76fc6ec7eeb89053fb40033c792fc85d6e" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" />
   <project remote="clo-la" name="kernel/prebuilts/build-tools" path="kernel_platform/prebuilts/kernel-build-tools" revision="b46264b70e3cdf70d08c9ae2df6ea3002b242ebc" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
-  <project remote="clo-la" name="kernel/qcom" path="kernel_platform/msm-kernel" revision="ddc0554e2044abf7318c2546f0ab8f7f40105f36" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
+  <project remote="github" name="clo-op13r/android_kernel_oneplus_sm8650" path="kernel_platform/msm-kernel" revision="celerity">
         <linkfile dest="kernel_platform/build_with_bazel.py" src="build_with_bazel.py" />
         <linkfile dest="kernel_platform/build/qcom_build_extensions" src="qcom_build_extensions" />
     </project>
@@ -175,9 +176,7 @@
   <project remote="clo-la" name="kernel_platform/toolchain/prebuilts/ndk/r26" path="kernel_platform/prebuilts/ndk-r26" revision="abad5cbde7eb9684e37d7569810743a8a34826af" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
   <project remote="clo-la" name="kernelplatform/prebuilts-master/clang/host/linux-x86" path="kernel_platform/prebuilts/clang/host/linux-x86" revision="3ea68b3bfa638b5a222e95b15dc31c9012a0eb8e" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
   <project remote="clo-la" name="kernelplatform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" path="kernel_platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" revision="739d8a41b6096d384338a62995a04739aff8693d" upstream="refs/heads/ks-kernel.lnx.4.0.r16-rel" groups="ddk" />
-  <project remote="clo-la" name="platform/vendor/qcom-opensource/devicetree" path="kernel_platform/qcom/opensource/devicetree" revision="62d3c6308a083190ce9a52d35efd8604d75f14de" upstream="refs/heads/kernel.lnx.6.6.r17-rel">
-        <linkfile dest="kernel_platform/msm-kernel/arch/arm64/boot/dts/vendor" src="." />
-    </project>
+  <project remote="clo-la" name="platform/vendor/qcom-opensource/devicetree" path="kernel_platform/qcom/opensource/devicetree" revision="62d3c6308a083190ce9a52d35efd8604d75f14de" upstream="refs/heads/kernel.lnx.6.6.r17-rel" />
 
   <!-- LA.VENDOR.15.4.7.r2-02100-pakala.QISI16.0 (kernel drivers) -->
   <project remote="clo-la" name="platform/vendor/nxp/opensource/driver" path="vendor/nxp/opensource/driver" revision="f12c9b74948ddfa58ee9f544c0644c087732395e" upstream="refs/heads/nfc-driver.lnx.15.0.r11-rel">
@@ -240,4 +239,11 @@
         <linkfile dest="vendor/qcom/defs/board-defs/vendor/ese_kernel_board.mk" src="ese_kernel_board.mk" />
     </project>
 
+  <!-- Oplus 8650 (6.6 port) -->
+  <project remote="github" name="8650-kernel/kernel_platform_oplus" path="kernel_platform/oplus" revision="oplus-8650" />
+  <project remote="github" name="clo-op13r/kernel_platform_qcom_proprietary_devicetree" path="kernel_platform/qcom/proprietary/devicetree" revision="celerity">
+    <linkfile dest="kernel_platform/msm-kernel/arch/arm64/boot/dts/vendor" src="." />
+  </project>
+  <project remote="github" name="clo-op13r/vendor_oplus" path="vendor/oplus" revision="celerity" />
 </manifest>
+
